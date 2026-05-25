@@ -1,0 +1,13 @@
+{
+  "overall_status": "stable",
+  "features_monitored": 10,
+  "features_stable": 10,
+  "features_warning": 0,
+  "features_alert": 0,
+  "alert_features": [],
+  "warning_features": [],
+  "prediction_psi": null,
+  "prediction_status": "no_model",
+  "mean_score_shift": 0.0,
+  "drift_simulation_strength": 0.3
+}

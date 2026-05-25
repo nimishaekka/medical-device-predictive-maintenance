@@ -1,0 +1,17 @@
+data/raw/
+data/processed/
+mlflow_runs/0*/
+mlflow_runs/1*/
+mlflow_runs/2*/
+mlflow_runs/3*/
+mlflow_runs/4*/
+mlflow_runs/5*/
+mlflow_runs/6*/
+mlflow_runs/7*/
+mlflow_runs/8*/
+mlflow_runs/9*/
+mlflow_runs/models/
+__pycache__/
+*.pyc
+.env
+.DS_Store

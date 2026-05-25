@@ -1,0 +1,11 @@
+feature,psi_score,status,ref_mean,monitor_mean,mean_shift_pct
+error_sum_7d,0.028196,stable,7.158,7.1396,-0.26
+utilization_rate,0.00387,stable,0.3997,0.3997,-0.01
+vib_mean_7d,0.001423,stable,0.2117,0.2104,-0.61
+temp_mean_7d,0.001121,stable,50.6815,50.7742,0.18
+temp_slope_7d,0.001103,stable,0.0169,0.0315,86.75
+vibration_rms,0.000695,stable,0.2129,0.2116,-0.62
+temperature_c,0.00055,stable,50.7518,50.8729,0.24
+vib_slope_7d,2.2e-05,stable,0.0003,0.0003,-1.83
+error_count,2.1e-05,stable,1.0733,1.0699,-0.31
+usage_hours,3e-06,stable,5.1958,5.1952,-0.01
